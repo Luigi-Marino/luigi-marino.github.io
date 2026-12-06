@@ -1,19 +1,5 @@
-﻿# slappie64.github.io
-# Luigi Marino's Personal Website
+# luigi-marino.com
 
-Welcome to my personal website! This landing page showcases my journey as a **Software Developer**, **Powerlifter**, and **Father**.
+Personal website of Luigi Marino: father, powerlifter, developer.
 
-## Features
-
-- **Hero Section**: A full-screen background with a bold headline introducing myself.
-- **About Section**: A brief bio about my journey and skills.
-- **Contact Section**: Simple form to get in touch with me.
-
-## Tech Stack
-
-- **HTML**
-- **CSS**
-- **JavaScript**
-
-## Contact
-You can reach me at emails@luigi-marino.com or connect with me on GitHub.
+A single static page (`index.html`, plain HTML and CSS with a little JavaScript), served by GitHub Pages at [www.luigi-marino.com](https://www.luigi-marino.com).
